@@ -1,0 +1,4 @@
+swagger estatísticas do PIX: https://olinda.bcb.gov.br/olinda/servico/Pix_DadosAbertos/versao/v1/swagger-ui3#/ 
+swagger Estatísticas de Meios de Pagamento: https://olinda.bcb.gov.br/olinda/servico/MPV_DadosAbertos/versao/v1/swagger-ui3#/
+swagger Espectativas de Mercado: https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/swagger-ui3#/
+agregador api IBGE: https://servicodados.ibge.gov.br/api/docs/agregados?versao=3
